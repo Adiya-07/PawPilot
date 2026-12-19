@@ -1,0 +1,2 @@
+# Only needed to regenerate sprites (tools/make_assets.py). Sprites are already included.
+pillow>=10.1

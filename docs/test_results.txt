@@ -1,0 +1,13 @@
+Command: python -m unittest discover -s tests -v
+Result: 81 tests passed (including the PySide6 offscreen UI suite).
+
+New behavior coverage:
+- At least 100 offline dialogue lines, recent-repeat avoidance, contextual app messages, and mood selection.
+- Ignored-pet sadness, focus-aware chatter cadence, chatter toggle, and spontaneous nonverbal playful cues.
+- Supplied mood sprite-sheet loading/alignment and emotion-to-animation/dialogue synchronization.
+- Repeated distraction attempts produce angry mood and repeat-specific dialogue.
+
+Existing coverage still passes for focus sessions, app allow/block classification, safe window closure, unsaved-work
+protection, harness policy, audit, and emergency stop.
+Windows-native foreground monitoring, window actions, tray behavior, global hotkey, and real taskbar interaction
+still require the manual checks in docs/05-testing.md.
